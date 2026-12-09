@@ -4,6 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Lexicon Keys](https://img.shields.io/badge/Meta--Knowledge%20Keys-59%20Verified-brightgreen.svg)](./references/)
+[![Languages](https://img.shields.io/badge/Languages-Global%20Multilingual-0EA5E9.svg)](./SKILL.md)
 [![skills.sh](https://img.shields.io/badge/skills.sh-npx%20skills%20add-111111.svg)](https://skills.sh/Yun-BaiBai/plain-to-meta/plain-to-meta)
 [![LobeHub](https://img.shields.io/badge/LobeHub-Skills%20Market-6366F1.svg)](https://lobehub.com/skills/yun-baibai-plain-to-meta)
 [![ClawHub](https://img.shields.io/badge/ClawHub-v3.3.1-EA580C.svg)](https://clawhub.ai/Yun-BaiBai/plain-to-meta)
