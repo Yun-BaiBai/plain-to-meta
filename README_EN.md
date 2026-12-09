@@ -3,15 +3,11 @@
 > **Empowering anyone to Vibe Code with world-class design and architecture.** First align intent through plain-talk frontier questions and playback so AI never builds the wrong thing; then translate the confirmed goal into **59 verified Meta-Knowledge & Design Style Keys** across 7 volumes—enforcing **Orient -> Borrow -> Ground & Falsify** so AI delivers concrete code, layouts, and systems instead of hollow "expert" tone cosplay.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
-[![Agent Skills Standard](https://img.shields.io/badge/Standard-Agent%20Skills-blue.svg)](./SKILL.md)
-[![Vibe Coding](https://img.shields.io/badge/Vibe%20Coding-Native%20Ready-38BDF8.svg)](./references/07-vibe-coding-and-design-styles.md)
 [![Lexicon Keys](https://img.shields.io/badge/Meta--Knowledge%20Keys-59%20Verified-brightgreen.svg)](./references/)
-[![Version](https://img.shields.io/badge/Version-v3.3.1%20Global%20Multilingual-purple.svg)](./SKILL.md)
-[![Languages](https://img.shields.io/badge/Languages-Global%20Multilingual-0EA5E9.svg)](./SKILL.md)
 [![skills.sh](https://img.shields.io/badge/skills.sh-npx%20skills%20add-111111.svg)](https://skills.sh/Yun-BaiBai/plain-to-meta/plain-to-meta)
-[![Agensi](https://img.shields.io/badge/Agensi-Free%20Skill-059669.svg)](https://www.agensi.io/skills/plain-to-meta-plain-language-to-domain-meta-knowledge-keys)
 [![LobeHub](https://img.shields.io/badge/LobeHub-Skills%20Market-6366F1.svg)](https://lobehub.com/skills/yun-baibai-plain-to-meta)
 [![ClawHub](https://img.shields.io/badge/ClawHub-v3.3.1-EA580C.svg)](https://clawhub.ai/Yun-BaiBai/plain-to-meta)
+[![Agensi](https://img.shields.io/badge/Agensi-Free%20Skill-059669.svg)](https://www.agensi.io/skills/plain-to-meta-plain-language-to-domain-meta-knowledge-keys)
 
 [简体中文文档](./README.md) | [Before vs. After Showcase (7 Cases)](./examples/before-after-showcase.md) | [Contributing Guide](./CONTRIBUTING.md)
 
