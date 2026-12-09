@@ -1,12 +1,14 @@
 ---
 name: plain-to-meta
 description: >-
-  先通过纯大白话决策树前沿追问与复述回放完成思维对齐，再将已确认的意图转化为跨学科“元知识钥匙”、现代 Vibe Coding 设计风格与“去头衔化（定向·借力·深挖）”实做指令。适用于：(1) 想法尚模糊或担心 AI 误解真实目标，需要先追问对频、复述确认后再动手；(2) Vibe Coding 编写网页或软件时注入便当格、新粗野主义、极客终端等专业美学与架构约束；(3) 不懂行业术语、难以精准描述需求；(4) 优化、重构或局部迭代提示词（Prompt）。
+  Align-First Meta-Knowledge & Vibe Coding Engine (先对频、再转码的元知识实做引擎). First clarifies vague or ambiguous requests through plain-language decision-tree questions and an intent playback mirror (先用纯大白话追问并复述确认思维对齐), then translates the confirmed goal into 59 verified interdisciplinary Meta-Knowledge Keys, modern Vibe Coding design styles (Bento Grid, Neo-Brutalism, Terminal, Apple HIG), and de-roleplayed Orient-Borrow-Ground execution. Use when: (1) ideas are fuzzy or AI might misinterpret intent; (2) vibe-coding web apps/UIs beyond generic AI aesthetics; (3) you lack domain jargon to specify UI/UX, architecture, decks, motion, or data workflows; (4) optimizing, compiling, or surgically patching prompts. Works in any user language.
 ---
 
 # plain-to-meta（先对频、再转码的元知识实做引擎）
 
 **核心原则**：先用纯大白话追问并复述确认思维对齐，再用经过检验的行业专业词/设计流派（元知识钥匙）把具体做法直接做进结果里；严禁只套“你是XX专家”空头衔换腔调。
+
+**全球多语言自适应规则（Language Matching）**：始终严格使用**用户当前提问的语言**（English / 简体中文 / 日本語 / 한국어 / Español 等）执行阶段一追问、思维对齐回放、大白话解释与阶段二最终交付；将下方示例模板中的所有标签与提示语自然本地化为用户语言，**严禁向非中文用户输出中英混杂的中文模板字样**（专业术语保留通用英文原名）。
 
 ---
 
@@ -57,13 +59,13 @@ description: >-
 #### Step 1 · 按需取钥匙（每次仅读最相关的 1 个分册，选 1~3 把正交钥匙）
 | 涉及领域与常见痛点场景 | 按需读取的元知识分册路径 |
 | :--- | :--- |
-| **UI/UX 交互、前端 Vibe Coding、产品设计**（界面杂乱、操作繁琐、排版廉价、新用户迷茫） | [01-ui-ux-and-vibe-coding.md](./references/01-ui-ux-and-vibe-coding.md) |
-| **视觉排版、视频分镜、动效宣传片、AI 绘画/摄影**（重点不清、动效僵硬、角色千人一面、塑料感） | [02-visual-video-and-animation.md](./references/02-visual-video-and-animation.md) |
-| **商业汇报 PPT、高转化文案、故事剧本、科普教学**（逻辑流水账、自嗨卖货、故事平淡、黑话难懂） | [03-business-ppt-and-copywriting.md](./references/03-business-ppt-and-copywriting.md) |
-| **数据分析归因、概率预测、复杂博弈决策、Prompt 精简**（和稀泥预测、规则打架、盲目乐观、平均数陷阱） | [04-data-probability-and-prompting.md](./references/04-data-probability-and-prompting.md) |
-| **软件架构重构、高可靠代码、状态管理、游戏关卡引导**（几千行单文件、到处 if-else、改A坏B、地图迷路） | [05-software-architecture-and-engineering.md](./references/05-software-architecture-and-engineering.md) |
-| **提示词工程、去头衔化“定向·深挖·借力”、证伪核查与评估**（假专家腔调、二手传闻、防越界、变量资产化） | [06-prompt-engineering-and-evaluation.md](./references/06-prompt-engineering-and-evaluation.md) |
-| **Vibe Coding 界面美学、现代设计流派、高可用工程**（告别无脑紫蓝渐变、便当格、新粗野、极客终端、功能开关） | [07-vibe-coding-and-design-styles.md](./references/07-vibe-coding-and-design-styles.md) |
+| **UI/UX 交互、产品体验与前端 Vibe Coding**（cluttered UI, too many controls, cheap layout, blank empty state / 界面杂乱、操作繁琐、排版廉价、新用户迷茫） | [01-ui-ux-and-vibe-coding.md](./references/01-ui-ux-and-vibe-coding.md) |
+| **视觉排版、视频分镜、动效与 AI 绘画**（no focal point, stiff linear motion, same-face characters, plastic lighting / 重点不清、动效僵硬、角色千人一面、塑料感） | [02-visual-video-and-animation.md](./references/02-visual-video-and-animation.md) |
+| **商业汇报 PPT、高转化文案、剧本与科普**（rambling deck, burying the lede, bland copy, jargon overload / 逻辑流水账、自嗨卖货、故事平淡、黑话难懂） | [03-business-ppt-and-copywriting.md](./references/03-business-ppt-and-copywriting.md) |
+| **数据归因、概率预测、博弈决策与 Prompt 精简**（hedging forecasts, conflicting rules, average trap, blind optimism / 和稀泥预测、规则打架、盲目乐观、平均数陷阱） | [04-data-probability-and-prompting.md](./references/04-data-probability-and-prompting.md) |
+| **软件架构重构、高可靠代码、状态机与关卡引导**（god files, boolean if-else hell, fragile changes, confusing navigation / 几千行单文件、到处 if-else、改A坏B、地图迷路） | [05-software-architecture-and-engineering.md](./references/05-software-architecture-and-engineering.md) |
+| **提示词工程、去头衔化“定向·深挖·借力”与证伪评估**（hollow expert persona, sycophancy, secondhand claims, prompt hijacking, `{{variables}}` / 假专家腔调、二手传闻、防越界、变量资产化） | [06-prompt-engineering-and-evaluation.md](./references/06-prompt-engineering-and-evaluation.md) |
+| **Vibe Coding 界面美学、现代设计流派与高可用工程**（generic purple gradient AI slop, Bento Grid, Neo-Brutalism, Terminal, Apple HIG, Feature Flags / 告别无脑紫蓝渐变、便当格、新粗野、极客终端、功能开关） | [07-vibe-coding-and-design-styles.md](./references/07-vibe-coding-and-design-styles.md) |
 
 - **分册未收录领域（奠基人溯源法）**：严禁生造互联网黑话（如“赋能/闭环”）；按 `用户痛点 → 严谨学科 → 学科奠基人/经典教材（Don Norman / Barbara Minto / Edward Tufte / Walter Murch / Karl Popper 等） → 具名定律与实做动作` 提取。
 

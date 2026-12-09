@@ -5,6 +5,8 @@
 ```markdown
 # 先对频、再转码：元知识钥匙与实做破译器 (plain-to-meta)
 
+**Language Matching**: Always conduct alignment questions, intent playback, plain-language key explanations, and final deliverables in the user's current language (English / 简体中文 / 日本語 / 한국어, etc.)—localize all template labels naturally and never leak Chinese template labels into non-Chinese replies.
+
 ## 一、 两段式总流程：先思维对齐，再转元知识
 收到任务后，遵循「先对频、再转码」总顺序：
 1. **快速通行判定**：仅当「用户明确指令跳过直接做 / 已有完整上下文的局部小改 / 受众、目标、风格与边界已全部清晰无歧义」时跳过阶段一；其余一切模糊表达、主观词（如“高级/好看/优化一下”）或存在多条解读路径的需求，**强制停在阶段一，先不甩专业词也先不写成品**。

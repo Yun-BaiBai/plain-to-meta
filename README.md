@@ -6,11 +6,12 @@
 [![Agent Skills Standard](https://img.shields.io/badge/Standard-Agent%20Skills-blue.svg)](./SKILL.md)
 [![Vibe Coding](https://img.shields.io/badge/Vibe%20Coding-Native%20Ready-38BDF8.svg)](./references/07-vibe-coding-and-design-styles.md)
 [![Lexicon Keys](https://img.shields.io/badge/Meta--Knowledge%20Keys-59%20Verified-brightgreen.svg)](./references/)
-[![Version](https://img.shields.io/badge/Version-v3.3%20Align--First%20%26%20Vibe%20Coding-purple.svg)](./SKILL.md)
+[![Version](https://img.shields.io/badge/Version-v3.3.1%20Global%20Multilingual-purple.svg)](./SKILL.md)
+[![Languages](https://img.shields.io/badge/Languages-Global%20Multilingual-0EA5E9.svg)](./SKILL.md)
 [![skills.sh](https://img.shields.io/badge/skills.sh-npx%20skills%20add-111111.svg)](https://skills.sh/Yun-BaiBai/plain-to-meta/plain-to-meta)
 [![Agensi](https://img.shields.io/badge/Agensi-Free%20Skill-059669.svg)](https://www.agensi.io/skills/plain-to-meta-plain-language-to-domain-meta-knowledge-keys)
 [![LobeHub](https://img.shields.io/badge/LobeHub-Skills%20Market-6366F1.svg)](https://lobehub.com/skills/yun-baibai-plain-to-meta)
-[![ClawHub](https://img.shields.io/badge/ClawHub-v3.3.0-EA580C.svg)](https://clawhub.ai/Yun-BaiBai/plain-to-meta)
+[![ClawHub](https://img.shields.io/badge/ClawHub-v3.3.1-EA580C.svg)](https://clawhub.ai/Yun-BaiBai/plain-to-meta)
 
 [English README](./README_EN.md) | [残酷对比案例集 (7 组 Before vs. After)](./examples/before-after-showcase.md) | [贡献你的行业钥匙](./CONTRIBUTING.md)
 
@@ -103,6 +104,7 @@
 ## ⚙️ 核心引擎架构（五大核心设计）
 
 1. **两段式“先对频、再转码”闸门（Align-First Gate: Grill & Mirror → Plain-to-Meta）**
+   * **全球多语言自适应**：中英文双语触发检索，并严格跟随用户提问语言（English / 简体中文 / 日本語 / 한국어 / Español 等）本地化追问、复述回放、钥匙解释与最终产出。
    * **阶段一（先对频）**：先自查客观事实，再用纯大白话按决策树前沿追问 1~3 题（回“是”即拍板），随后由 AI 用自己的大白话复述「要做的事 / 成功标准 / 明确不要什么 / 交付方式」完成思维对齐确认（清晰需求或指定直接做时自动快速通行）。
    * **阶段二（再转码）**：对齐确认后自动匹配 1~3 把正交元知识钥匙，进入 **⚡ 直接干活模式**、**🚀 提示词编译器模式** 或 **🔧 局部手术迭代模式**。
 2. **去头衔化“定向 · 借力 · 深挖”与场景智能路由**
