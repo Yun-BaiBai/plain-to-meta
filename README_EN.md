@@ -48,19 +48,19 @@
 
 These editorial mockups show how aligning intent first and applying specific domain keys reshape understanding, layout, and structure.
 
-### Showcase 0: Align Intent First, Translate Second
+### Showcase 1: Align Intent First, Translate Second
 
 <p align="center">
   <img src="./assets/comparisons/00-align-first.en.png" alt="Comparison for vague prompts: left guesses blindly, right asks plain-language questions and mirrors understanding before translating into modular UI keys." width="100%" />
 </p>
 
-### Showcase 1: One Brief, Two Landing Pages
+### Showcase 2: One Brief, Two Landing Pages
 
 <p align="center">
   <img src="./assets/comparisons/01-vibe-coding-landing.en.png" alt="Two landing pages for the same video tool. An asymmetric grid gives the sample clip and Create action more prominence." width="100%" />
 </p>
 
-### Showcase 2: Progressive Disclosure in a Video Editor
+### Showcase 3: Progressive Disclosure in a Video Editor
 
 <p align="center">
   <img src="./assets/comparisons/02-progressive-disclosure.en.png" alt="The same video editor with all settings visible, compared with a layout that keeps common actions upfront and moves advanced controls behind a menu." width="100%" />
