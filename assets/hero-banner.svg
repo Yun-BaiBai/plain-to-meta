@@ -45,7 +45,7 @@
     🔑 plain-to-meta · 元知识钥匙与专家实做引擎
   </text>
   <text x="600" y="106" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="13.5">
-    告别“高端大气”大白话与“你是XX专家”假人设：从日常痛点直达 70+ 种顶级界面设计美学与跨界架构元知识
+    先追问与大白话复述完成思维对齐，再直达 70+ 种顶级设计美学与跨界架构元知识
   </text>
 
   <!-- Left Card: Colloquial Input (Pain Points) -->
@@ -78,34 +78,34 @@
   <g transform="translate(365, 256)">
     <line x1="0" y1="15" x2="52" y2="15" stroke="#F59E0B" stroke-width="3" stroke-dasharray="5 3"/>
     <polygon points="50,7 66,15 50,23" fill="#F59E0B"/>
-    <text x="33" y="0" text-anchor="middle" fill="#FBBF24" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700">逆向匹配</text>
+    <text x="33" y="0" text-anchor="middle" fill="#FBBF24" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700">先对频</text>
   </g>
 
-  <!-- Center Card: Dual-Core Engine -->
+  <!-- Center Card: Two-Stage Engine -->
   <g transform="translate(440, 125)">
     <rect width="320" height="290" rx="16" fill="url(#engineCard)" stroke="url(#goldGrad)" stroke-width="2"/>
     <rect x="20" y="16" width="280" height="32" rx="8" fill="#F59E0B" fill-opacity="0.18" stroke="#F59E0B" stroke-width="1"/>
     <text x="160" y="37" text-anchor="middle" fill="#FDE68A" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="800">
-      ⚙️ 双核引擎 · 定向借力实做与资产化
+      ⚙️ 两段式引擎 · 先对频再转码实做
     </text>
 
     <g transform="translate(20, 58)" font-family="system-ui, 'Microsoft YaHei', sans-serif">
-      <rect x="0" y="0" width="280" height="48" rx="8" fill="#111827" fill-opacity="0.85" stroke="#38BDF8" stroke-width="1"/>
-      <text x="10" y="18" fill="#7DD3FC" font-size="11.5" font-weight="700">一、定向 (Orient)：交底目的排查遗漏</text>
-      <text x="10" y="36" fill="#94A3B8" font-size="10.5">先查缺漏前置条件，不锁死残缺表面动作</text>
+      <rect x="0" y="0" width="280" height="50" rx="8" fill="#111827" fill-opacity="0.85" stroke="#10B981" stroke-width="1.2"/>
+      <text x="10" y="18" fill="#6EE7B7" font-size="11.5" font-weight="700">🧭 阶段一：前沿追问 + 大白话复述对齐</text>
+      <text x="10" y="37" fill="#CBD5E1" font-size="10">先自查事实，再纯人话追问并复述目标，确认同频再转码</text>
 
-      <rect x="0" y="54" width="280" height="52" rx="8" fill="#111827" fill-opacity="0.85" stroke="#F59E0B" stroke-width="1.2"/>
-      <text x="10" y="72" fill="#FCD34D" font-size="11.5" font-weight="700">二、借力 (Borrow)：70+ 把跨界专业钥匙</text>
-      <text x="10" y="90" fill="#E5E7EB" font-size="10.5">便当格 · 新粗野 · 终端极客 · 渐进披露 · 金字塔</text>
-      <text x="10" y="102" fill="#A5B4FC" font-size="9.5">✨ 每把钥匙配一句话人话锚点，直接做进结果</text>
+      <rect x="0" y="56" width="280" height="50" rx="8" fill="#111827" fill-opacity="0.85" stroke="#38BDF8" stroke-width="1"/>
+      <text x="10" y="74" fill="#7DD3FC" font-size="11.5" font-weight="700">🎯 阶段二 · 一、定向 (Orient)</text>
+      <text x="10" y="93" fill="#94A3B8" font-size="10.5">排查前置遗漏步骤，锁定边界与三轨分流</text>
 
-      <rect x="0" y="112" width="280" height="48" rx="8" fill="#111827" fill-opacity="0.85" stroke="#38BDF8" stroke-width="1"/>
-      <text x="10" y="130" fill="#7DD3FC" font-size="11.5" font-weight="700">三、深挖 (Ground &amp; Falsify)：一手穿透与证伪</text>
-      <text x="10" y="148" fill="#94A3B8" font-size="10.5">找推翻当前判断的反面证据 + 认知诚实清单</text>
+      <rect x="0" y="112" width="280" height="54" rx="8" fill="#111827" fill-opacity="0.85" stroke="#F59E0B" stroke-width="1.2"/>
+      <text x="10" y="129" fill="#FCD34D" font-size="11.5" font-weight="700">🔑 阶段二 · 二、借力 (Borrow)：70+ 钥匙</text>
+      <text x="10" y="145" fill="#E5E7EB" font-size="10">便当格 · 新粗野 · 极客终端 · 渐进披露 · 金字塔</text>
+      <text x="10" y="159" fill="#A5B4FC" font-size="9.5">✨ 附人话锚点，直接做进结果</text>
 
-      <rect x="0" y="166" width="280" height="52" rx="8" fill="#111827" fill-opacity="0.85" stroke="#10B981" stroke-width="1.2"/>
-      <text x="10" y="184" fill="#6EE7B7" font-size="11.5" font-weight="700">🧭 决策树前沿追问 (Frontier Grilling)</text>
-      <text x="10" y="202" fill="#CBD5E1" font-size="10.5">查事实归 AI、拍板归用户；每题必附“回‘是’采纳”</text>
+      <rect x="0" y="172" width="280" height="48" rx="8" fill="#111827" fill-opacity="0.85" stroke="#38BDF8" stroke-width="1"/>
+      <text x="10" y="190" fill="#7DD3FC" font-size="11.5" font-weight="700">🔍 阶段二 · 三、深挖 (Ground &amp; Falsify)</text>
+      <text x="10" y="208" fill="#94A3B8" font-size="10.5">一手溯源 + 反面证伪检验 + 未验证清单</text>
     </g>
   </g>
 

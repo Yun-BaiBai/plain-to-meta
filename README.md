@@ -1,12 +1,12 @@
 # 🔑 plain-to-meta（元知识钥匙与 Vibe Coding 专家实做引擎）
 
-> **让小白也能轻松优雅地 Vibe Coding：告别“高端大气”等空洞大白话，也告别“你是XX专家”的假腔调！专为 Cursor、Windsurf、Bolt、v0 与复杂任务打造：1 秒逆向激活 70+ 种顶级界面设计美学与跨界架构元知识，让 AI 真正按专家标准写代码、排版面、出结果。**
+> **让小白也能轻松优雅地 Vibe Coding：告别“高端大气”等空洞大白话，也告别“你是XX专家”的假腔调！先通过纯大白话追问与复述完成思维对齐，再 1 秒逆向激活 70+ 种顶级界面设计美学与跨界架构元知识，让 AI 真正按专家标准写代码、排版面、出结果。**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Agent Skills Standard](https://img.shields.io/badge/Standard-Agent%20Skills-blue.svg)](./SKILL.md)
 [![Vibe Coding](https://img.shields.io/badge/Vibe%20Coding-Native%20Ready-38BDF8.svg)](./references/07-vibe-coding-and-design-styles.md)
 [![Lexicon Keys](https://img.shields.io/badge/Meta--Knowledge%20Keys-70%2B%20Verified-brightgreen.svg)](./references/)
-[![Version](https://img.shields.io/badge/Version-v3.2%20Vibe%20Coding%20%26%20Frontier-purple.svg)](./SKILL.md)
+[![Version](https://img.shields.io/badge/Version-v3.3%20Align--First%20%26%20Vibe%20Coding-purple.svg)](./SKILL.md)
 
 [English README](./README_EN.md) | [残酷对比案例集 (7 组 Before vs. After)](./examples/before-after-showcase.md) | [贡献你的行业钥匙](./CONTRIBUTING.md)
 
@@ -65,7 +65,7 @@
 | *“用自然语言让 AI 写前端，永远都是俗气的紫色渐变和塑料质感”* | 惨白底、无脑紫蓝弥散光晕、千篇一律的模板卡片 | **便当格 (`Bento Grid`) / 新粗野主义 (`Neo-Brutalism`) / 极客终端 (`Terminal`)** | 瞬间切换世界级工业美学：4 轨非对称网格、纯黑 2px 硬框实体投影、或等宽 CLI 命令行极客风 |
 | *“Vibe Coding 写出的工具把几十个参数全铺在首页，太难用”* | 首屏堆砌 58 个控件，新用户打开直接认知超载 | **渐进式披露 (`Progressive Disclosure`) + `席克定律`** | 首屏仅保留 80% 主干功能（**<18 个元素**），高阶低频参数折叠进二级抽屉按需触发 |
 | *“写‘你是XX专家’，结果只换了黑话腔调，做法没变”* | 满嘴专家套话，只给空泛建议，不改实际方案步骤 | **去头衔化：定向·深挖·借力 (`Orient-Ground-Borrow`)** | 砍掉空头衔；先补齐前置遗漏工作，**把跨领域做法直接做进结果里**，检查到底多做了什么 |
-| *“AI 追问我一堆它自己能查到的代码事实，或者一次抛 10 个问题像审讯”* | 连珠炮式抛出一长串开放式问题，不给默认方案，回答极累 | **决策树前沿追问 (`Decision-Tree Frontier Grilling`) + `术语人话锚点`** | **查事实归 AI、拍板归用户**；每轮只问 **1~3 个当前前沿决策点**，且每题必附**专家推荐方案（回“是”即可一键采纳）** |
+| *“想法还没说透，AI 误解意图就乱套专业词开干 / 一次抛 10 个审讯问题”* | 自作聪明按脑补意思强行开工，或连珠炮式抛出一长串黑话问题 | **决策树前沿追问 + 大白话复述对齐 (`Frontier Grilling & Intent Mirroring`)** | **先查事实再纯人话追问 1~3 题（回“是”采纳），AI 用自己的话复述目标确认同频后，再转元知识精准实做** |
 | *“AI 顺着我的话瞎夸，或把网上二手帖子当铁证”* | 迎合用户预设观点，把营销号二手传言写成已核实事实 | **波普尔证伪 (`Falsification`) + `一手证据溯源` + `未验证清单`** | 强制寻找**推翻当前判断的反面证据**；穿透核对官方原始条款；**单独列出未核实与待确认项** |
 | *“Prompt 塞了 38 条爆款技巧，AI 反而写得精神分裂、顾此失彼”* | 强行同时套用所有规则，文风僵硬支离破碎 | **消融实验 (`Ablation Study`)** | 控制变量逐一剥离测试边际贡献，剔除冗余干扰项，提纯为 **8 条正交黄金准则** |
 | *“给了两队历史数据问谁能赢，AI 只会和稀泥说各有千秋”* | 输出正确的废话：“足球是圆的，双方都有机会……” | **蒙特卡洛模拟 (`Monte Carlo Simulation`)** | 建立泊松分布底模 $\rightarrow$ 引入随机变量跑 **10,000 次仿真实验** $\rightarrow$ 给出精确胜率分布区间 |
@@ -89,8 +89,9 @@
 3. **证据沙箱隔离与 `{{变量}}` 资产化保护（Evidence Isolation & Variable Assetization）**
    * **防元指令越界**：将待优化文本视为静态 `<prompt_evidence>` 证据，杜绝 AI 把“不要交互/输出JSON/翻译这段话”错误当成对当前对话的指令去执行。
    * **动态变量提取与零损保护**：100% 逐字保留原提示词中的 `{{variable_name}}` 占位符，并主动将高频可变业务参数抽离为可复用的动态插槽。
-4. **四模态交互 + 六维量化评分 + 决策树前沿追问（6D Scorecard & Decision-Tree Frontier Grilling）**
-   * 支持 **⚡ 静默实做模式（术语附一句话人话解释）**、**🚀 提示词编译器模式（附六维诊断评分）**、**🔧 靶向手术迭代模式（只改局部补丁，不破坏已验证规则）** 与 **🧭 决策树前沿追问模式（查事实归 AI、拍板归用户，每轮只问当前前沿决策点并附默认推荐方案，用户回“是”即可拍板）**。
+4. **两段式“先对频、再转码”闸门（Align-First Gate: Grill & Mirror → Plain-to-Meta）**
+   * **阶段一（先对频）**：先自查客观事实，再用纯大白话按决策树前沿追问 1~3 题（回“是”即拍板），随后由 AI 用自己的大白话复述「要做的事 / 成功标准 / 不要什么 / 交付方式」完成思维对齐确认（清晰需求或指定直接做时自动快速通行）。
+   * **阶段二（再转码）**：对齐确认后自动匹配元知识钥匙并进入 **⚡ 静默实做模式（术语附一句话人话解释）**、**🚀 提示词编译器模式（附六维诊断评分）** 或 **🔧 靶向手术迭代模式（只改局部补丁，不破坏已验证规则）**。
 5. **第一性原理“奠基人溯源检索法”（解决静态词表未覆盖领域）**
    * 面对医疗、建筑、法律、编曲等任意冷门领域，**严禁生造互联网黑话**，强制执行四步溯源：`用户痛点 → 所属严谨学科 → 检索学科奠基人/经典教科书（如 Don Norman / Barbara Minto / Edward Tufte / Walter Murch / Karl Popper） → 提取具名定律并转化为实做步骤`。
 6. **渐进式披露（Progressive Disclosure）7 大垂直分册词库（70+ 核心钥匙与设计美学）**
@@ -101,7 +102,7 @@
      * 📊 [03 - 商业汇报 PPT、高转化文案、剧本与科普](./references/03-business-ppt-and-copywriting.md)（7 把钥匙：金字塔原理与MECE、SCQA叙事、PAS转化模型、黄金圈法则、救猫咪节拍表与Show Don't Tell、损失厌恶、费曼同构类比）
      * 🎲 [04 - 数据归因、概率预测、复杂博弈与 Prompt 优化](./references/04-data-probability-and-prompting.md)（7 把钥匙：消融实验、蒙特卡洛模拟、杜邦指标树、辛普森悖论、事前验尸与红队推演、纳什均衡与二阶思维、贝叶斯更新）
      * 🏗️ [05 - 软件工程架构、重构、高可靠系统与关卡设计](./references/05-software-architecture-and-engineering.md)（6 把钥匙：单一职责与关注点分离、有限状态机 FSM、契约式防御编程、幂等性与退避抖动、绞杀者模式、迪士尼视觉磁石与面包屑引导）
-     * 🧪 [06 - 提示词工程、去头衔化“定向·深挖·借力”与量化评估](./references/06-prompt-engineering-and-evaluation.md)（9 把钥匙：去头衔化三步实做流、波普尔证伪与一手溯源、认知诚实与未验证清单、三轨分流架构、证据隔离防越界、`{{变量}}`资产化、六维量化评分与靶向补丁迭代、少样本正反例锚定、决策树前沿追问与事实/决策分离）
+     * 🧪 [06 - 提示词工程、去头衔化“定向·深挖·借力”与量化评估](./references/06-prompt-engineering-and-evaluation.md)（9 把钥匙：去头衔化三步实做流、波普尔证伪与一手溯源、认知诚实与未验证清单、三轨分流架构、证据隔离防越界、`{{变量}}`资产化、六维量化评分与靶向补丁迭代、少样本正反例锚定、决策树前沿追问与大白话复述对齐）
 
 ---
 
