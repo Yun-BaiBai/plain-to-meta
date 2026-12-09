@@ -47,34 +47,17 @@ body:
       required: true
 
   - type: textarea
-    id: pain_point
+    id: details
     attributes:
-      label: 用户大白话痛点 / Plain-Language Pain Point
-      description: 用第一人称还原普通用户平时会怎么大白话吐槽这个问题。
-      placeholder: "例如：“我让 AI 做一个视频生成工具页，结果把几十个参数全堆在首页，密密麻麻完全看不懂！”"
-    validations:
-      required: true
-
-  - type: textarea
-    id: consensus
-    attributes:
-      label: 行业隐性共识 / Implicit Domain Consensus
-      description: 用 1~2 句话一针见血地指出外行忽略了什么、专家默认遵循什么底层公理。
-      placeholder: "例如：80% 的用户只在 80% 时间里用 20% 核心功能，把低频参数与主干路径混排会造成认知超载。"
-    validations:
-      required: true
-
-  - type: textarea
-    id: rules
-    attributes:
-      label: 核心执行准则 / Concrete Actionable Rules (3–4 items)
-      description: 写下 3~4 条具体的、最好带定量或可核验边界的动作指令，让 AI 能直接照着做。
+      label: 专业词补充 / Term Notes
+      description: 可自由补充（例如：用户大白话痛点、行业隐形共识、核心执行准则），挑你最了解的写几句即可，其余由维护者整理补全。
       placeholder: |
-        1. 首屏仅保留核心主干控件，交互元素总数控制在 15~18 个以内；
-        2. 低频高阶调优参数一律收纳进折叠抽屉或“高级设置”弹窗，默认隐藏；
-        3. 条件联动与报错仅在相关操作触发后动态显示。
+        例如：
+        - 用户大白话痛点：让 AI 做工具页时把几十个参数全堆在首页，看着乱又难上手
+        - 行业隐性共识：80% 的用户只用 20% 核心功能，低频参数混在首屏会造成认知超载
+        - 核心执行准则：首屏只留核心主干控件（15~18 个以内），低频高级参数收进折叠抽屉
     validations:
-      required: true
+      required: false
 
   - type: input
     id: credit
