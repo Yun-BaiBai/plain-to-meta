@@ -1,6 +1,6 @@
 # 🔑 plain-to-meta (Align-First Meta-Knowledge & Vibe Coding Engine)
 
-> **Empowering anyone to Vibe Code with world-class design and architecture.** First align intent through plain-talk frontier questions and playback so AI never builds the wrong thing; then translate the confirmed goal into **59 verified Meta-Knowledge & Design Style Keys** across 7 volumes—enforcing **Orient $\rightarrow$ Borrow $\rightarrow$ Ground & Falsify** so AI delivers concrete code, layouts, and systems instead of hollow "expert" tone cosplay.
+> **Empowering anyone to Vibe Code with world-class design and architecture.** First align intent through plain-talk frontier questions and playback so AI never builds the wrong thing; then translate the confirmed goal into **59 verified Meta-Knowledge & Design Style Keys** across 7 volumes—enforcing **Orient -> Borrow -> Ground & Falsify** so AI delivers concrete code, layouts, and systems instead of hollow "expert" tone cosplay.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Agent Skills Standard](https://img.shields.io/badge/Standard-Agent%20Skills-blue.svg)](./SKILL.md)
@@ -70,6 +70,34 @@ These editorial mockups show how aligning intent first and applying specific dom
   <img src="./assets/comparisons/02-progressive-disclosure.en.png" alt="The same video editor with all settings visible, compared with a layout that keeps common actions upfront and moves advanced controls behind a menu." width="100%" />
 </p>
 
+### Showcase 4: Pyramid Principle for Executive Decks
+
+<p align="center">
+  <img src="./assets/comparisons/03-pyramid-principle.en.png" alt="Opening slide comparison of the same quarterly business review: right leads with the verdict, conversion chart, and approval ask on Slide 1." width="100%" />
+</p>
+
+### Showcase 5: Silhouette Rule for Character Design
+
+<p align="center">
+  <img src="./assets/comparisons/04-character-silhouettes.en.png" alt="Silhouette comparison of the same fantasy party: right distinguishes classes through square, sharp triangle, circle, and asymmetric geometry." width="100%" />
+</p>
+
+| Your Plain-Talk Complaint / Old Pitfall | ❌ Generic Default Output (Guessing / Buzzwords / Tone Cosplay) | 🔑 Meta-Knowledge Keys Activated | ✅ Concrete Shift After Align-First & Domain Injection |
+| :--- | :--- | :--- | :--- |
+| *"AI starts coding from guesses before my intent is clear, or bombards me with 10 jargon questions"* | Jumps straight into assumptions, or interrogates users with a wall of technical terms | **Decision-Tree Frontier Grilling & Intent Mirroring (`Frontier Grilling & Intent Mirroring`)** | **Researches facts itself first, asks 1–3 plain-talk decisions (`Reply "Yes"`), and mirrors the goal in plain words before coding** |
+| *"Vibe-coded web apps always look like cheesy purple gradients and plastic cards"* | Washed-out white or generic indigo glow with cookie-cutter cards | **Bento Grid / Neo-Brutalism / Terminal Aesthetic** | **Instant shift to industrial aesthetics: 4-track asymmetric grid, sharp 2px hard-shadow frames, or monospace CLI workspace** |
+| *"Vibe-coded tools dump 50 knobs and settings onto the home screen"* | 58 controls crammed above the fold causing immediate cognitive overload | **Progressive Disclosure + `Hick's Law`** | **Keeps 80% core workflows upfront (<18 elements) and moves low-frequency tuning into collapsible drawers** |
+| *"Writing 'You are a top expert' only changes the buzzwords, not the actual workflow"* | Flowery expert tone paired with shallow, unchanged checklists | **De-Roleplayed Execution (`Orient -> Borrow -> Ground & Falsify`)** | **Strips persona fluff; fixes omitted prerequisites upfront and bakes cross-disciplinary rules directly into output** |
+| *"AI agrees blindly with my assumptions or treats random blog posts as verified facts"* | Sycophantic validation or citing secondhand rumors as confirmed truth | **Popperian Falsification + Primary Sourcing + Unverified Log** | **Actively hunts disconfirming counter-evidence, traces primary official docs, and isolates unchecked items** |
+| *"Stuffing 38 best-practice rules into one prompt makes the AI incoherent"* | Conflicting instructions fighting each other, producing stiff output | **Ablation Study (`Ablation Study`)** | **Tests marginal contribution per rule, strips interfering clutter, and distills down to 8 orthogonal laws** |
+| *"Given historical stats for two teams, AI hedges with 'anything can happen'"* | Empty truisms with zero probabilistic rigor or actionable bounds | **Monte Carlo Simulation (`Monte Carlo Simulation`)** | **Models baseline distributions -> runs 10,000+ stochastic simulations -> outputs calibrated win-rate intervals** |
+| *"AI-generated decks look pretty but read like a diary with the point buried at the end"* | 9 slides of background before finally revealing the recommendation | **Pyramid Principle + `MECE` + `SCQA`** | **Puts the verdict upfront on Slide 1–2, writes action titles across every slide, and structures evidence MECE** |
+| *"Mobile video storyboards pack tiny boxes everywhere with zero visual focus"* | Uniform grid density fighting for attention everywhere at once | **F-Shaped Pattern + `60-30-10 Color Rule`** | **Anchors focal elements along top/left eye-tracking bands and preserves 35%+ negative space** |
+| *"AI product motion videos feel stiff like old slide transitions"* | Linear constant-speed slides with zero weight or mechanical elasticity | **Disney's 12 Principles (`Disney's 12 Principles`)** | **Injects anticipation, squash & stretch, spring easing, and arcs for physical production weight** |
+| *"Four characters in one scene all share the same face and only differ by outfit color"* | Identical height, posture, and proportions—indistinguishable in shadow | **Silhouette Rule + `Shape Language`** | **Readable even as solid black cutouts via contrasting square/triangle/circle geometry and signature props** |
+
+👉 Explore all 7 deep-dive before/after cases & exact prompts: [examples/before-after-showcase.md](./examples/before-after-showcase.md)
+
 ---
 
 ## ⚙️ Core Engine Architecture (5 Pillars)
@@ -84,13 +112,13 @@ These editorial mockups show how aligning intent first and applying specific dom
    - Treats user-supplied prompts as static `<prompt_evidence>` to prevent instruction hijacking, preserves `{{variable_name}}` placeholders 100%, and pairs every shown domain key with a 1-sentence plain explanation—compiling text/code prompts into clean 3-part specs and visual/video prompts into 5-layer optical/motion directives.
 4. **First-Principles Pioneer Tracing**: For niche domains outside the static lexicon, traces `Pain Point -> Academic Discipline -> Founding Pioneer (Don Norman, Barbara Minto, Edward Tufte, Walter Murch, Karl Popper) -> Named Law & Action Steps`.
 5. **59 Verified Keys across 7 Progressive-Disclosure Volumes**:
-   - 🎨 [07 - Vibe Coding Interface Aesthetics, Modern Design Styles & Resilient Engineering](./references/07-vibe-coding-and-design-styles.md) (16 Keys: Bento Grid, Neo-Brutalism, Terminal Aesthetic, Apple HIG, Notion Canvas, Claymorphism, Frutiger Aero, Bauhaus, Wabi-Sabi, Feature Flag & Quick-Pick Guide)
-   - 📘 [01 - UI/UX, Product Experience & Vibe Coding](./references/01-ui-ux-and-vibe-coding.md) (8 Keys)
-   - 🎬 [02 - Visual Layout, Storyboarding, Motion & AI Art](./references/02-visual-video-and-animation.md) (6 Keys)
-   - 📊 [03 - Executive Decks, Conversion Copywriting & Storytelling](./references/03-business-ppt-and-copywriting.md) (7 Keys)
-   - 🎲 [04 - Data Attribution, Probabilistic Forecasting & Game Theory](./references/04-data-probability-and-prompting.md) (7 Keys)
-   - 🏗️ [05 - Software Architecture, Refactoring & Resilient Systems](./references/05-software-architecture-and-engineering.md) (6 Keys)
-   - 🧪 [06 - Prompt Engineering, De-Roleplayed Execution & Evaluation](./references/06-prompt-engineering-and-evaluation.md) (9 Keys, including `Decision-Tree Frontier Grilling & Intent Mirroring`)
+   - 🎨 [07 - Vibe Coding Interface Aesthetics, Modern Design Styles & Resilient Engineering](./references/07-vibe-coding-and-design-styles.md) (16 Keys: Bento Grid, Neo-Brutalism, Terminal Aesthetic, Apple HIG, SaaS Dark Glow, Notion Canvas, Glassmorphism, Swiss Minimalism, Claymorphism, Kinetic Typography, Memphis & Geometric, Frutiger Aero, Bauhaus, Wabi-Sabi, Feature Flag & Deployment Guardrails, Quick-Pick Style Matrix)
+   - 📘 [01 - UI/UX, Product Experience & Vibe Coding](./references/01-ui-ux-and-vibe-coding.md) (8 Keys: Progressive Disclosure, Hick's & Miller's Law, Swiss 8pt Grid, Gestalt Grouping, Optimistic UI & Skeleton Screens, Fogg Behavior Model, Poka-Yoke, Fitts's Thumb Zone)
+   - 🎬 [02 - Visual Layout, Storyboarding, Motion & AI Art](./references/02-visual-video-and-animation.md) (6 Keys: F-Shaped Pattern, Disney's 12 Principles, Silhouette Rule & Shape Language, Walter Murch's Rule of Six, Rembrandt & Teal-and-Orange Lighting, 60-30-10 Rule)
+   - 📊 [03 - Executive Decks, Conversion Copywriting & Storytelling](./references/03-business-ppt-and-copywriting.md) (7 Keys: Pyramid Principle & MECE, SCQA Narrative, PAS Copywriting, Golden Circle, Save the Cat Beat Sheet & Show Don't Tell, Loss Aversion, Feynman Isomorphic Analogy)
+   - 🎲 [04 - Data Attribution, Probabilistic Forecasting & Game Theory](./references/04-data-probability-and-prompting.md) (7 Keys: Ablation Study, Monte Carlo Simulation, DuPont Metric Tree, Simpson's Paradox, Pre-Mortem & Red Teaming, Nash Equilibrium & Second-Order Thinking, Bayesian Updating)
+   - 🏗️ [05 - Software Architecture, Refactoring & Resilient Systems](./references/05-software-architecture-and-engineering.md) (6 Keys: SRP & Separation of Concerns, Finite State Machines (FSM), Design by Contract, Idempotency & Exponential Backoff, Strangler Fig Pattern, Disney's Visual Weenie & Breadcrumbing)
+   - 🧪 [06 - Prompt Engineering, De-Roleplayed Execution & Evaluation](./references/06-prompt-engineering-and-evaluation.md) (9 Keys: De-Roleplayed Orient-Borrow-Ground Flow, Popperian Falsification & Primary Sourcing, Epistemic Honesty & Unverified Log, Tri-Track Architecture, Evidence Sandbox Isolation, `{{variable}}` Assetization, Six-Dimensional Evaluation & Targeted Patching, Few-Shot Anchoring, Decision-Tree Frontier Grilling & Intent Mirroring)
 
 ---
 
@@ -130,9 +158,27 @@ Import [`adapters/prompt-optimizer-template.json`](./adapters/prompt-optimizer-t
 
 ---
 
-## 🤝 Acknowledgements
+## 🛠️ Local Lexicon Search & Validation Tools
+
+The repository includes a zero-dependency Node.js validator [`scripts/validate_lexicon.js`](./scripts/validate_lexicon.js) and a Python CLI helper [`scripts/validate_lexicon.py`](./scripts/validate_lexicon.py) to validate schema integrity across all 7 volumes or look up keys quickly:
+
+```bash
+# Validate all 59 Meta-Knowledge Keys across the 7 reference volumes
+node scripts/validate_lexicon.js
+
+# Search matching Meta-Knowledge Keys from the command line
+python scripts/validate_lexicon.py --search "Bento"
+python scripts/validate_lexicon.py --search "Pyramid"
+python scripts/validate_lexicon.py --search "Monte Carlo"
+```
+
+---
+
+## 🤝 Acknowledgements & Contributing
 
 > 💡 **Special Thanks**: Part of the modern design styles and interaction taxonomy in Volume 07 was inspired by the open-source project [SPICYTATER AI Collaborative Guide](https://spicytater.cn). Kudos to all open-source developers championing clear AI human-machine expression!
+
+Every practitioner's tacit know-how is bounded by their own field—together, contributors turn those blind spots into an open **Interdisciplinary Meta-Knowledge Dictionary for the AI Era**. Read the [Contributing Guide (CONTRIBUTING.md)](./CONTRIBUTING.md) or open an Issue / Pull Request to add keys from your domain!
 
 ## 📄 License
 
