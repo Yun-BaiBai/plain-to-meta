@@ -48,31 +48,31 @@
 
 以下为设计示意，展示同一任务经过“先对频”及采用具体方法后，理解准确度、布局与表达结构如何跃迁。
 
-### 对比零：先对齐想法，再转化专业词
+### 对比一：先对齐想法，再转化专业词
 
 <p align="center">
   <img src="./assets/comparisons/00-align-first.zh.png" alt="需求模糊时的前后对比：左侧直接脑补开干，右侧先纯人话追问并复述确认思维对齐后再转元知识执行。" width="100%" />
 </p>
 
-### 对比一：用便当格重排产品首屏
+### 对比二：用便当格重排产品首屏
 
 <p align="center">
   <img src="./assets/comparisons/01-vibe-coding-landing.zh.png" alt="Bento 网格界面前后对比，使用同一个短片工具、文案和样片。" width="100%" />
 </p>
 
-### 对比二：让常用操作先出现
+### 对比三：让常用操作先出现
 
 <p align="center">
   <img src="./assets/comparisons/02-progressive-disclosure.zh.png" alt="短片编辑器对比。左侧展开所有设置，右侧优先展示脚本、风格和生成预览。" width="100%" />
 </p>
 
-### 对比三：用金字塔原理组织汇报
+### 对比四：用金字塔原理组织汇报
 
 <p align="center">
   <img src="./assets/comparisons/03-pyramid-principle.zh.png" alt="同一份季度复盘的开场页对比，右侧在第一页给出结论和预算诉求。" width="100%" />
 </p>
 
-### 对比四：用剪影区分角色
+### 对比五：用剪影区分角色
 
 <p align="center">
   <img src="./assets/comparisons/04-character-silhouettes.zh.png" alt="同一支小队的剪影对比，右侧用方形、三角形、圆形和不对称体块区分职业。" width="100%" />
