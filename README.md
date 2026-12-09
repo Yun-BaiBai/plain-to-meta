@@ -7,6 +7,8 @@
 [![Vibe Coding](https://img.shields.io/badge/Vibe%20Coding-Native%20Ready-38BDF8.svg)](./references/07-vibe-coding-and-design-styles.md)
 [![Lexicon Keys](https://img.shields.io/badge/Meta--Knowledge%20Keys-59%20Verified-brightgreen.svg)](./references/)
 [![Version](https://img.shields.io/badge/Version-v3.3%20Align--First%20%26%20Vibe%20Coding-purple.svg)](./SKILL.md)
+[![skills.sh](https://img.shields.io/badge/skills.sh-npx%20skills%20add-111111.svg)](https://skills.sh/Yun-BaiBai/plain-to-meta/plain-to-meta)
+[![Agensi](https://img.shields.io/badge/Agensi-Free%20Skill-059669.svg)](https://www.agensi.io/skills/plain-to-meta-plain-language-to-domain-meta-knowledge-keys)
 
 [English README](./README_EN.md) | [残酷对比案例集 (7 组 Before vs. After)](./examples/before-after-showcase.md) | [贡献你的行业钥匙](./CONTRIBUTING.md)
 
@@ -124,7 +126,17 @@
 
 ## 📦 快速安装指南（全平台兼容）
 
-### 方式 1：Antigravity / Claude Code（原生 Agent Skill 规范）
+### 方式 1：一键跨平台安装（推荐 · `skills.sh` 官方 CLI）
+
+一条命令自动适配 Claude Code、Cursor、Codex、Antigravity、Gemini CLI、OpenClaw 等主流 Agent 生态：
+
+```bash
+npx skills add Yun-BaiBai/plain-to-meta
+```
+
+也可以在 [`skills.sh` 详情页](https://skills.sh/Yun-BaiBai/plain-to-meta/plain-to-meta) 或 [`Agensi.io` 商店页](https://www.agensi.io/skills/plain-to-meta-plain-language-to-domain-meta-knowledge-keys) 直接查看与获取。
+
+### 方式 2：Antigravity / Claude Code（原生 Agent Skill 规范）
 
 将本仓库克隆或复制到你的全局/工作区 Skills 目录即可自动生效：
 
@@ -136,15 +148,15 @@ git clone https://github.com/Yun-BaiBai/plain-to-meta.git ~/.gemini/config/skill
 git clone https://github.com/Yun-BaiBai/plain-to-meta.git ~/.claude/skills/plain-to-meta
 ```
 
-### 方式 2：Cursor / Windsurf 用户
+### 方式 3：Cursor / Windsurf 用户
 
 直接将 [`adapters/cursor-windsurf-rules.mdc`](./adapters/cursor-windsurf-rules.mdc) 复制到你项目的 `.cursor/rules/` 目录下。
 
-### 方式 3：ChatGPT / Claude 网页版 / DeepSeek / Kimi / 豆包 用户
+### 方式 4：ChatGPT / Claude 网页版 / DeepSeek / Kimi / 豆包 用户
 
 无需安装任何代码！直接打开 [`adapters/standalone-system-prompt.md`](./adapters/standalone-system-prompt.md)，一键复制其中的代码块，粘贴到网页端 AI 的 **自定义指令（Custom Instructions）** 或 **智能体设定** 中即可。
 
-### 方式 4：Prompt Optimizer（`linshenkx/prompt-optimizer`）用户
+### 方式 5：Prompt Optimizer（`linshenkx/prompt-optimizer`）用户
 
 如果你正在使用开源的 Prompt Optimizer 桌面端/网页端，可直接导入本仓库提供的自定义模板 [`adapters/prompt-optimizer-template.json`](./adapters/prompt-optimizer-template.json)，为你的优化器装上 59 把跨学科元知识钥匙与“先对频·定向借力”实做内核！
 

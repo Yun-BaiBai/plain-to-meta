@@ -7,6 +7,8 @@
 [![Vibe Coding](https://img.shields.io/badge/Vibe%20Coding-Native%20Ready-38BDF8.svg)](./references/07-vibe-coding-and-design-styles.md)
 [![Lexicon Keys](https://img.shields.io/badge/Meta--Knowledge%20Keys-59%20Verified-brightgreen.svg)](./references/)
 [![Version](https://img.shields.io/badge/Version-v3.3%20Align--First%20%26%20Vibe%20Coding-purple.svg)](./SKILL.md)
+[![skills.sh](https://img.shields.io/badge/skills.sh-npx%20skills%20add-111111.svg)](https://skills.sh/Yun-BaiBai/plain-to-meta/plain-to-meta)
+[![Agensi](https://img.shields.io/badge/Agensi-Free%20Skill-059669.svg)](https://www.agensi.io/skills/plain-to-meta-plain-language-to-domain-meta-knowledge-keys)
 
 [简体中文文档](./README.md) | [Before vs. After Showcase (7 Cases)](./examples/before-after-showcase.md) | [Contributing Guide](./CONTRIBUTING.md)
 
@@ -92,7 +94,17 @@ These editorial mockups show how aligning intent first and applying specific dom
 
 ## 📦 Installation across Ecosystems
 
-### 1. Antigravity / Claude Code (Native Agent Skill)
+### 1. One-Command Cross-Agent Install (Recommended via `skills.sh`)
+
+Install across Claude Code, Cursor, Codex, Antigravity, Gemini CLI, OpenClaw, and other Agent Skills–compatible tools in a single command:
+
+```bash
+npx skills add Yun-BaiBai/plain-to-meta
+```
+
+Also available on [`skills.sh`](https://skills.sh/Yun-BaiBai/plain-to-meta/plain-to-meta) and [`Agensi.io`](https://www.agensi.io/skills/plain-to-meta-plain-language-to-domain-meta-knowledge-keys).
+
+### 2. Antigravity / Claude Code (Native Agent Skill)
 
 ```bash
 # Antigravity Global Skill
@@ -102,15 +114,15 @@ git clone https://github.com/Yun-BaiBai/plain-to-meta.git ~/.gemini/config/skill
 git clone https://github.com/Yun-BaiBai/plain-to-meta.git ~/.claude/skills/plain-to-meta
 ```
 
-### 2. Cursor / Windsurf
+### 3. Cursor / Windsurf
 
 Copy [`adapters/cursor-windsurf-rules.mdc`](./adapters/cursor-windsurf-rules.mdc) into your workspace's `.cursor/rules/` directory.
 
-### 3. ChatGPT / Claude Web / DeepSeek / Custom GPTs
+### 4. ChatGPT / Claude Web / DeepSeek / Custom GPTs
 
 Copy the system prompt from [`adapters/standalone-system-prompt.md`](./adapters/standalone-system-prompt.md) directly into your Custom Instructions or Project Instructions.
 
-### 4. Prompt Optimizer (`linshenkx/prompt-optimizer`) Custom Template
+### 5. Prompt Optimizer (`linshenkx/prompt-optimizer`) Custom Template
 
 Import [`adapters/prompt-optimizer-template.json`](./adapters/prompt-optimizer-template.json) into Prompt Optimizer to equip it with our v3.3 engine (59 verified Meta-Knowledge Keys, Vibe Coding design styles, Two-Stage Align-First gate, Orient-Borrow-Ground execution, and Decision-Tree Frontier Grilling).
 
