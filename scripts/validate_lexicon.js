@@ -24,8 +24,12 @@ for (let file of files) {
   const blocks = content.split(/^##\s+🔑\s+/m);
   const keys = [];
   for (let i = 1; i < blocks.length; i++) {
-    const block = blocks[i];
-    const lines = block.trim().split(/\r?\n/);
+    const trimmed = blocks[i].trim();
+    if (!trimmed) {
+      keys.push({ file, title: '(空标题)', body: '', missing: [...REQUIRED_SECTIONS] });
+      continue;
+    }
+    const lines = trimmed.split(/\r?\n/);
     const title = lines[0].trim();
     const body = lines.slice(1).join('\n');
     const missing = REQUIRED_SECTIONS.filter(req => !body.includes(req));

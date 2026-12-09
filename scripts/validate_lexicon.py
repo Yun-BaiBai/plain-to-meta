@@ -31,6 +31,14 @@ def parse_keys_from_markdown(md_path: pathlib.Path) -> list[dict]:
     keys = []
     for block in blocks[1:]:
         lines = block.strip().splitlines()
+        if not lines:
+            keys.append({
+                "file": md_path.name,
+                "title": "(空标题)",
+                "body": "",
+                "missing_sections": list(REQUIRED_SECTIONS),
+            })
+            continue
         title = lines[0].strip()
         body = "\n".join(lines[1:])
         missing = [req for req in REQUIRED_SECTIONS if req not in body]
