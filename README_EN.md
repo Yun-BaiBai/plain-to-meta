@@ -9,6 +9,8 @@
 [![Version](https://img.shields.io/badge/Version-v3.3%20Align--First%20%26%20Vibe%20Coding-purple.svg)](./SKILL.md)
 [![skills.sh](https://img.shields.io/badge/skills.sh-npx%20skills%20add-111111.svg)](https://skills.sh/Yun-BaiBai/plain-to-meta/plain-to-meta)
 [![Agensi](https://img.shields.io/badge/Agensi-Free%20Skill-059669.svg)](https://www.agensi.io/skills/plain-to-meta-plain-language-to-domain-meta-knowledge-keys)
+[![LobeHub](https://img.shields.io/badge/LobeHub-Skills%20Market-6366F1.svg)](https://lobehub.com/skills/yun-baibai-plain-to-meta)
+[![ClawHub](https://img.shields.io/badge/ClawHub-v3.3.0-EA580C.svg)](https://clawhub.ai/Yun-BaiBai/plain-to-meta)
 
 [简体中文文档](./README.md) | [Before vs. After Showcase (7 Cases)](./examples/before-after-showcase.md) | [Contributing Guide](./CONTRIBUTING.md)
 
@@ -102,7 +104,7 @@ Install across Claude Code, Cursor, Codex, Antigravity, Gemini CLI, OpenClaw, an
 npx skills add Yun-BaiBai/plain-to-meta
 ```
 
-Also available on [`skills.sh`](https://skills.sh/Yun-BaiBai/plain-to-meta/plain-to-meta) and [`Agensi.io`](https://www.agensi.io/skills/plain-to-meta-plain-language-to-domain-meta-knowledge-keys).
+Also available on [`skills.sh`](https://skills.sh/Yun-BaiBai/plain-to-meta/plain-to-meta), [`LobeHub`](https://lobehub.com/skills/yun-baibai-plain-to-meta), [`ClawHub`](https://clawhub.ai/Yun-BaiBai/plain-to-meta), and [`Agensi.io`](https://www.agensi.io/skills/plain-to-meta-plain-language-to-domain-meta-knowledge-keys).
 
 ### 2. Antigravity / Claude Code (Native Agent Skill)
 

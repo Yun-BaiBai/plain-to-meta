@@ -9,6 +9,8 @@
 [![Version](https://img.shields.io/badge/Version-v3.3%20Align--First%20%26%20Vibe%20Coding-purple.svg)](./SKILL.md)
 [![skills.sh](https://img.shields.io/badge/skills.sh-npx%20skills%20add-111111.svg)](https://skills.sh/Yun-BaiBai/plain-to-meta/plain-to-meta)
 [![Agensi](https://img.shields.io/badge/Agensi-Free%20Skill-059669.svg)](https://www.agensi.io/skills/plain-to-meta-plain-language-to-domain-meta-knowledge-keys)
+[![LobeHub](https://img.shields.io/badge/LobeHub-Skills%20Market-6366F1.svg)](https://lobehub.com/skills/yun-baibai-plain-to-meta)
+[![ClawHub](https://img.shields.io/badge/ClawHub-v3.3.0-EA580C.svg)](https://clawhub.ai/Yun-BaiBai/plain-to-meta)
 
 [English README](./README_EN.md) | [残酷对比案例集 (7 组 Before vs. After)](./examples/before-after-showcase.md) | [贡献你的行业钥匙](./CONTRIBUTING.md)
 
@@ -134,7 +136,7 @@
 npx skills add Yun-BaiBai/plain-to-meta
 ```
 
-也可以在 [`skills.sh` 详情页](https://skills.sh/Yun-BaiBai/plain-to-meta/plain-to-meta) 或 [`Agensi.io` 商店页](https://www.agensi.io/skills/plain-to-meta-plain-language-to-domain-meta-knowledge-keys) 直接查看与获取。
+也可以在 [`skills.sh`](https://skills.sh/Yun-BaiBai/plain-to-meta/plain-to-meta)、[`LobeHub`](https://lobehub.com/skills/yun-baibai-plain-to-meta)、[`ClawHub`](https://clawhub.ai/Yun-BaiBai/plain-to-meta) 或 [`Agensi.io`](https://www.agensi.io/skills/plain-to-meta-plain-language-to-domain-meta-knowledge-keys) 直接查看与获取。
 
 ### 方式 2：Antigravity / Claude Code（原生 Agent Skill 规范）
 
