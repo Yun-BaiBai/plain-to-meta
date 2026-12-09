@@ -7,7 +7,7 @@
 [![Languages](https://img.shields.io/badge/Languages-Global%20Multilingual-0EA5E9.svg)](./SKILL.md)
 [![skills.sh](https://img.shields.io/badge/skills.sh-npx%20skills%20add-111111.svg)](https://skills.sh/Yun-BaiBai/plain-to-meta/plain-to-meta)
 [![LobeHub](https://img.shields.io/badge/LobeHub-Skills%20Market-6366F1.svg)](https://lobehub.com/skills/yun-baibai-plain-to-meta)
-[![ClawHub](https://img.shields.io/badge/ClawHub-v3.3.1-EA580C.svg)](https://clawhub.ai/Yun-BaiBai/plain-to-meta)
+[![ClawHub](https://img.shields.io/badge/ClawHub-v3.3.2-EA580C.svg)](https://clawhub.ai/Yun-BaiBai/plain-to-meta)
 [![Agensi](https://img.shields.io/badge/Agensi-Free%20Skill-059669.svg)](https://www.agensi.io/skills/plain-to-meta-plain-language-to-domain-meta-knowledge-keys)
 
 [简体中文文档](./README.md) | [Before vs. After Showcase (7 Cases)](./examples/before-after-showcase.md) | [Contributing Guide](./CONTRIBUTING.md)
