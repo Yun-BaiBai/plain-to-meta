@@ -1,0 +1,86 @@
+name: "🔑 贡献新行业元知识钥匙 / Submit a New Meta-Knowledge Key"
+description: "向《AI 时代跨学科元知识开源词典》推荐一个硬核专业词钥匙 / Contribute a verified domain key"
+title: "[New Key] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢共同建设《AI 时代跨学科元知识开源词典》！提交的钥匙需满足 **3 条标准**：
+        1. **有学术或工业界具名出处**（如经典论文、教科书定律、行业公认模型；拒绝空洞流行黑话）；
+        2. **能直接转化为 3~4 条可验证的动作约束**（拒绝“高端大气”等泛形容词）；
+        3. **提供中英文对照**，方便大模型跨语种激活对应概念簇。
+
+  - type: dropdown
+    id: volume
+    attributes:
+      label: 所属分册 / Target Volume
+      options:
+        - "01 UI/UX 交互与产品体验 (UI/UX & Product Experience)"
+        - "02 视觉排版、视频分镜与动效 (Visual, Video & Animation)"
+        - "03 商业汇报、文案与剧本 (Business Decks, Copywriting & Storytelling)"
+        - "04 数据归因、概率预测与博弈 (Data, Probability & Game Theory)"
+        - "05 软件工程架构与高可靠系统 (Software Architecture & Engineering)"
+        - "06 提示词工程与思维对齐 (Prompt Engineering & Alignment)"
+        - "07 Vibe Coding 界面美学与现代设计流派 (Vibe Coding & Design Styles)"
+        - "🆕 建议新建垂直领域分册（如医疗/法律/建筑/音乐等）"
+    validations:
+      required: true
+
+  - type: input
+    id: term
+    attributes:
+      label: 专业词中英文名称 / Domain Term (ZH & EN)
+      description: 建议采用「中文专业术语 (English Term)」格式。
+      placeholder: "例如：渐进式披露 (Progressive Disclosure)"
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: 概念出处 / Authoritative Source
+      description: 提出者姓名、经典著作或所属严谨学科分支。
+      placeholder: "例如：Jakob Nielsen（尼尔森诺曼集团人机交互准则）"
+    validations:
+      required: true
+
+  - type: textarea
+    id: pain_point
+    attributes:
+      label: 用户大白话痛点 / Plain-Language Pain Point
+      description: 用第一人称还原普通用户平时会怎么大白话吐槽这个问题。
+      placeholder: "例如：“我让 AI 做一个视频生成工具页，结果把几十个参数全堆在首页，密密麻麻完全看不懂！”"
+    validations:
+      required: true
+
+  - type: textarea
+    id: consensus
+    attributes:
+      label: 行业隐性共识 / Implicit Domain Consensus
+      description: 用 1~2 句话一针见血地指出外行忽略了什么、专家默认遵循什么底层公理。
+      placeholder: "例如：80% 的用户只在 80% 时间里用 20% 核心功能，把低频参数与主干路径混排会造成认知超载。"
+    validations:
+      required: true
+
+  - type: textarea
+    id: rules
+    attributes:
+      label: 核心执行准则 / Concrete Actionable Rules (3–4 items)
+      description: 写下 3~4 条具体的、最好带定量或可核验边界的动作指令，让 AI 能直接照着做。
+      placeholder: |
+        1. 首屏仅保留核心主干控件，交互元素总数控制在 15~18 个以内；
+        2. 低频高阶调优参数一律收纳进折叠抽屉或“高级设置”弹窗，默认隐藏；
+        3. 条件联动与报错仅在相关操作触发后动态显示。
+    validations:
+      required: true
+
+  - type: input
+    id: credit
+    attributes:
+      label: 署名致谢（可选）/ Attribution Name (Optional)
+      description: 留空则默认使用你的 GitHub 账号名作为贡献者署名。
+      placeholder: "例如：你的名字 / ID / 主页"
+    validations:
+      required: false
