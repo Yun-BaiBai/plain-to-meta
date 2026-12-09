@@ -59,7 +59,7 @@ These mockups illustrate how specific layout and interaction constraints apply t
    - **Phase 2 (Translate & Deliver)**: Routes into **⚡ Mode A (Silent Execution with Plain-Language Anchor)**, **🚀 Mode B (Prompt Compiler with 6D Quantitative Scorecard)**, or **🔧 Mode C (Targeted Surgical Patching)**.
 5. **First-Principles Pioneer Tracing**: For niche domains outside the static lexicon, traces `Pain Point -> Academic Discipline -> Founding Pioneer (Don Norman, Barbara Minto, Edward Tufte, Walter Murch, Karl Popper) -> Named Law & Action Steps`.
 6. **7 Progressive-Disclosure Lexicon Volumes (70+ Verified Keys & Design Styles)**:
-   - 🎨 [07 - Vibe Coding Interface Aesthetics, 30+ Design Styles & Resilient Engineering](./references/07-vibe-coding-and-design-styles.md) (Bento Grid, Neo-Brutalism, Terminal Aesthetic, Apple HIG, Notion Canvas, Claymorphism, Frutiger Aero, Feature Flag, Skeleton Screen, Optimistic UI)
+   - 🎨 [07 - Vibe Coding Interface Aesthetics, 30+ Design Styles & Resilient Engineering](./references/07-vibe-coding-and-design-styles.md) (Bento Grid, Neo-Brutalism, Terminal Aesthetic, Apple HIG, Notion Canvas, Claymorphism, Frutiger Aero, Bauhaus, Wabi-Sabi, Feature Flag — 16 Keys)
    - 📘 [01 - UI/UX, Product Experience & Vibe Coding](./references/01-ui-ux-and-vibe-coding.md) (8 Keys)
    - 🎬 [02 - Visual Layout, Storyboarding, Motion & AI Art](./references/02-visual-video-and-animation.md) (6 Keys)
    - 📊 [03 - Executive Decks, Conversion Copywriting & Storytelling](./references/03-business-ppt-and-copywriting.md) (7 Keys)

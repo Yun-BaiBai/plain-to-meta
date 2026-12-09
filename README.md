@@ -96,7 +96,7 @@
    * 面对医疗、建筑、法律、编曲等任意冷门领域，**严禁生造互联网黑话**，强制执行四步溯源：`用户痛点 → 所属严谨学科 → 检索学科奠基人/经典教科书（如 Don Norman / Barbara Minto / Edward Tufte / Walter Murch / Karl Popper） → 提取具名定律并转化为实做步骤`。
 6. **渐进式披露（Progressive Disclosure）7 大垂直分册词库（70+ 核心钥匙与设计美学）**
    * 遵循其自身倡导的“渐进式披露”理念，按需读取对应分册，极致节省上下文 Token：
-     * 🎨 [07 - Vibe Coding 界面美学、30+ 现代设计流派与高可用工程](./references/07-vibe-coding-and-design-styles.md)（便当格 Bento Grid、新粗野主义 Neo-Brutalism、终端极客风 Terminal、苹果原生 Apple HIG、Notion风、黏土拟态、Frutiger Aero、功能开关 Feature Flag、骨架屏、乐观 UI 更新等 18+ 把钥匙与 33 种风格速选）
+     * 🎨 [07 - Vibe Coding 界面美学、30+ 现代设计流派与高可用工程](./references/07-vibe-coding-and-design-styles.md)（便当格 Bento Grid、新粗野主义 Neo-Brutalism、终端极客风 Terminal、苹果原生 Apple HIG、Notion风、黏土拟态、Frutiger Aero、包豪斯、日式侘寂、功能开关 Feature Flag 等 16 把核心钥匙与设计流派速选）
      * 📘 [01 - UI/UX 交互、产品体验与 Vibe Coding](./references/01-ui-ux-and-vibe-coding.md)（8 把钥匙：渐进式披露、席克定律、瑞士网格、格式塔完形、乐观 UI、福格行为模型、防呆法、费茨拇指热区）
      * 🎬 [02 - 视觉排版、视频分镜、动效与 AI 绘画](./references/02-visual-video-and-animation.md)（6 把钥匙：F型动线、迪士尼12原则、剪影原则与形状语言、穆尔奇剪辑六法则、伦勃朗光与青橙色调、60-30-10法则）
      * 📊 [03 - 商业汇报 PPT、高转化文案、剧本与科普](./references/03-business-ppt-and-copywriting.md)（7 把钥匙：金字塔原理与MECE、SCQA叙事、PAS转化模型、黄金圈法则、救猫咪节拍表与Show Don't Tell、损失厌恶、费曼同构类比）
