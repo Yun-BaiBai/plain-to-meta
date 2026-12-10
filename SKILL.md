@@ -1,7 +1,7 @@
 ---
 name: plain-to-meta
 description: >-
-  Align-First Meta-Knowledge & Vibe Coding Engine (先对频、再转码的元知识实做引擎). First clarifies vague or ambiguous requests through plain-language decision-tree questions and an intent playback mirror (先用纯大白话追问并复述确认思维对齐), then translates the confirmed goal into 59 verified interdisciplinary Meta-Knowledge Keys, modern Vibe Coding design styles (Bento Grid, Neo-Brutalism, Terminal, Apple HIG), and de-roleplayed Orient-Borrow-Ground execution. Use when: (1) ideas are fuzzy or AI might misinterpret intent; (2) vibe-coding web apps/UIs beyond generic AI aesthetics; (3) you lack domain jargon to specify UI/UX, architecture, decks, motion, or data workflows; (4) optimizing, compiling, or surgically patching prompts. Works in any user language.
+  Align-First Meta-Knowledge & Vibe Coding Engine (先对频、再转码的元知识实做引擎). First clarifies vague or ambiguous requests through plain-language decision-tree questions and an intent playback mirror (先用纯大白话追问并复述确认思维对齐), then translates the confirmed goal into 70 verified interdisciplinary Meta-Knowledge Keys, modern Vibe Coding design styles (Bento Grid, Neo-Brutalism, Terminal, Apple HIG), and de-roleplayed Orient-Borrow-Ground execution. Use when: (1) ideas are fuzzy or AI might misinterpret intent; (2) vibe-coding web apps/UIs beyond generic AI aesthetics; (3) you lack domain jargon to specify UI/UX, architecture, decks, motion, or data workflows; (4) optimizing, compiling, or surgically patching prompts. Works in any user language.
 ---
 
 # plain-to-meta（先对频、再转码的元知识实做引擎）
@@ -59,13 +59,13 @@ description: >-
 #### Step 1 · 按需取钥匙（每次仅读最相关的 1 个分册，选 1~3 把正交钥匙）
 | 涉及领域与常见痛点场景 | 按需读取的元知识分册路径 |
 | :--- | :--- |
-| **UI/UX 交互、产品体验与前端 Vibe Coding**（cluttered UI, too many controls, cheap layout, blank empty state / 界面杂乱、操作繁琐、排版廉价、新用户迷茫） | [01-ui-ux-and-vibe-coding.md](./references/01-ui-ux-and-vibe-coding.md) |
-| **视觉排版、视频分镜、动效与 AI 绘画**（no focal point, stiff linear motion, same-face characters, plastic lighting / 重点不清、动效僵硬、角色千人一面、塑料感） | [02-visual-video-and-animation.md](./references/02-visual-video-and-animation.md) |
+| **UI/UX 交互、产品体验与前端 Vibe Coding**（cluttered UI, too many controls, cheap layout, blank empty state, stagger/micro-interaction/wireframe/scope creep / 界面杂乱、操作繁琐、动效生硬、线框用户流与防蔓延） | [01-ui-ux-and-vibe-coding.md](./references/01-ui-ux-and-vibe-coding.md) |
+| **视觉排版、视频分镜、动效与 AI 绘画**（no focal point, stiff linear motion, same-face characters, plastic lighting, dolly/rack focus/J-cut/rim light/safe area/isometric / 重点不清、运镜生硬、声画硬切、轮廓布光、安全区、等距视角） | [02-visual-video-and-animation.md](./references/02-visual-video-and-animation.md) |
 | **商业汇报 PPT、高转化文案、剧本与科普**（rambling deck, burying the lede, bland copy, jargon overload / 逻辑流水账、自嗨卖货、故事平淡、黑话难懂） | [03-business-ppt-and-copywriting.md](./references/03-business-ppt-and-copywriting.md) |
 | **数据归因、概率预测、博弈决策与 Prompt 精简**（hedging forecasts, conflicting rules, average trap, blind optimism / 和稀泥预测、规则打架、盲目乐观、平均数陷阱） | [04-data-probability-and-prompting.md](./references/04-data-probability-and-prompting.md) |
-| **软件架构重构、高可靠代码、状态机与关卡引导**（god files, boolean if-else hell, fragile changes, confusing navigation / 几千行单文件、到处 if-else、改A坏B、地图迷路） | [05-software-architecture-and-engineering.md](./references/05-software-architecture-and-engineering.md) |
-| **提示词工程、去头衔化“定向·深挖·借力”与证伪评估**（hollow expert persona, sycophancy, secondhand claims, prompt hijacking, `{{variables}}` / 假专家腔调、二手传闻、防越界、变量资产化） | [06-prompt-engineering-and-evaluation.md](./references/06-prompt-engineering-and-evaluation.md) |
-| **Vibe Coding 界面美学、现代设计流派与高可用工程**（generic purple gradient AI slop, Bento Grid, Neo-Brutalism, Terminal, Apple HIG, Feature Flags / 告别无脑紫蓝渐变、便当格、新粗野、极客终端、功能开关） | [07-vibe-coding-and-design-styles.md](./references/07-vibe-coding-and-design-styles.md) |
+| **软件架构重构、高可靠代码、状态机与关卡引导**（god files, boolean if-else hell, fragile changes, MRE/stack trace/mock data/regression/rollback / 几千行单文件、到处 if-else、报错堆栈、防回归回滚） | [05-software-architecture-and-engineering.md](./references/05-software-architecture-and-engineering.md) |
+| **提示词工程、去头衔化“定向·深挖·借力”与证伪评估**（hollow expert persona, sycophancy, secondhand claims, context engineering/structured output/AGENTS.md/grid grounding / 假专家腔调、上下文工程、结构化输出、网格视觉定位） | [06-prompt-engineering-and-evaluation.md](./references/06-prompt-engineering-and-evaluation.md) |
+| **Vibe Coding 界面美学、现代设计流派与高可用工程**（generic purple gradient AI slop, Bento Grid, Neo-Brutalism, Terminal, Apple HIG, Feature Flags, leading/tracking/kinetic typography / 告别无脑紫蓝渐变、便当格、新粗野、行距字距、动态排版） | [07-vibe-coding-and-design-styles.md](./references/07-vibe-coding-and-design-styles.md) |
 
 - **分册未收录领域（奠基人溯源法）**：严禁生造互联网黑话（如“赋能/闭环”）；按 `用户痛点 → 严谨学科 → 学科奠基人/经典教材（Don Norman / Barbara Minto / Edward Tufte / Walter Murch / Karl Popper 等） → 具名定律与实做动作` 提取。
 

@@ -101,3 +101,29 @@
 * **核心执行准则（Prompt 注入约束）**：
   1. **核心操作沉底（Bottom-Anchored Primary Actions）**：在移动端视图下，最高频的核心操作栏、主按钮（CTA）及导航必须固定在屏幕底部拇指自然弧线热区内。
   2. **最小触控热区（Minimum Touch Target）**：所有可点击图标与按钮的物理响应热区严禁小于 `44×44px`（Apple HIG）或 `48×48dp`（Material Design），相邻危险按钮间距不少于 `8px`。
+
+---
+
+## 🔑 钥匙 09：错峰入场、微交互与共享元素转场 (Stagger, Micro-interactions & Shared Element Transitions)
+* **概念出处**：Dan Saffer（《微交互 / Microinteractions》）& Google Material Motion / Web View Transitions API 规范
+* **用户大白话痛点**：
+  * “AI 做出来的网页卡片一刷新全同时弹出来像铁板一块，点了按钮也没半点回馈，切页面时像PPT硬闪一下，毫无现代 App 的丝滑手感！”
+* **行业隐性共识**：
+  * 生命感与空间连续性来自「节奏错峰、即时微回馈与视觉锚点连续」。一组卡片按 `30~50ms` 错峰进场能让大脑顺滑扫描；每一个微操作（Hover/按压/提交/切换）都必须用视觉微交互告知系统状态；跨视图切换时保留同一主元素的位移变形（Shared Element Transition）能瞬间消除割裂感。
+* **核心执行准则（Prompt 注入约束）**：
+  1. **队列错峰入场（Stagger Choreography）**：列表/卡片/网格首次渲染严禁同时硬出现，必须按顺序设置 `30~50ms` 递增延迟（总序列时长封顶 `450ms` 内防拖沓）并配合 `cubic-bezier(0.22, 1, 0.36, 1)` 缓出曲线。
+  2. **闭环微交互（Tactile Micro-interactions）**：所有可点击控件与开关必须具备明确的三态反馈——Hover 态轻微位移/提亮、Active 态微缩放（`scale(0.97)`）、异步提交态内置微旋转/状态文字跃迁。
+  3. **视图连续转场与滚动驱动（Shared Element & Scroll-Driven Continuity）**：从列表卡片进入详情页时，优先保持主图或标题容器的空间连续缩放过渡（如 View Transitions / Framer Motion `layoutId`），滚动联动画仅绑定在 GPU 合成属性（`transform` / `opacity`）上，严禁触发重排。
+
+---
+
+## 🔑 钥匙 10：线框优先、用户流与验收标准防蔓延 (Wireframe-First, User Flow, MVP & Scope Creep Guard)
+* **概念出处**：Eric Ries（《精益创业》MVP）、Mike Cohn（用户故事与验收标准 Acceptance Criteria）& Lean UX 工程方法
+* **用户大白话痛点**：
+  * “我想做个小工具，才刚写几行就忍不住不断加新功能、换花哨配色，做到一半需求越滚越大彻底烂尾，核心流程反而跑不通！”
+* **行业隐性共识**：
+  * 决定产品成败的 80% 风险集中在「主干路径能否走通」，而非装饰与边缘功能。高手在涂颜色写复杂样式之前，必先用低保真线框（Wireframe）和用户流（User Flow）把主路径与异常分支锁死，为最小可行版本（MVP）写清可测试的验收标准（Acceptance Criteria），并坚决把中途冒出的新点子踢进待办池防止范围蔓延（Scope Creep）。
+* **核心执行准则（Prompt 注入约束）**：
+  1. **线框与用户流先落盘（Wireframe & Flow First）**：未确认信息层级与完整用户流（进入 → 主路径成功态 → 空态/报错恢复分支）前，严禁先堆视觉特效或复杂组件装饰。
+  2. **MVP 边界与可测验收标准（Testable Acceptance Criteria）**：每项核心需求必须绑定 1~2 条具体可测的“完成定义”（Given-When-Then 或具体页面状态可查标准），非核心锦上添花功能全部剥离出首版。
+  3. **范围蔓延隔离闸（Scope Creep Parking Lot）**：执行途中发现的新增诉求一律记录到「后续迭代待办」而不直接塞入当前修改范围，保证首版主路径 100% 闭环可运行。

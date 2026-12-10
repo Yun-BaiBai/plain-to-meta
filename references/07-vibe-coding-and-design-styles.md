@@ -224,6 +224,19 @@
   1. **声明式 Flag 包裹**：所有破坏性实验功能必须封装在统一的策略检查函数内（如 `if (isFeatureEnabled('NEW_CHECKOUT_FLOW')) { ... } else { ... }`）。
   2. **默认优雅回退（Graceful Fallback）**：新功能接口报错或超时必须无缝降级回退到稳态基础逻辑，严禁未经捕获向外抛出异常导致整页白屏。
 
+---
+
+## 🔑 钥匙 17：排印节奏、微距控制与动态排版 (Typographic Rhythm: Leading, Tracking & Kinetic Typography)
+* **概念出处**：Robert Bringhurst（《字体排印的要素》）& 现代数字屏幕动效排版规范
+* **用户大白话痛点**：
+  * “网页里的字看着挤成一团或者散得七零八落，大标题显得又蠢又呆板；想加点动态文字节奏又变成廉价闪烁跑马灯！”
+* **行业隐性共识**：
+  * 排印（Typography）占网页高级感的一半以上。核心秘密不在于换昂贵字体，而在于按字号反向收放「行高（Line Height / Leading）与字距（Letter-spacing / Tracking）」：大标题行高要紧、字距微负；小标签字距拉宽、大写提气；而动态排版（Kinetic Typography）只用于强化核心标题或节奏重音，绝不让正文乱晃。
+* **核心执行准则（Prompt 注入约束）**：
+  1. **标题与正文反向行高标尺（Leading Scale）**：正文行高保持舒适可读的 `1.55 ~ 1.7`，但 `32px+` 展示型大标题行高必须收紧至 `1.05 ~ 1.18`，消除行间“断层漏风感”。
+  2. **字距微调张力（Tracking Contrast）**：大号展示标题设置微负字距（`tracking-tight` / `-0.02em ~ -0.03em`）增强凝聚力；全大写或 `11~12px` 分类小标签拉宽字距（`tracking-wider` / `+0.08em`）营造杂志精致感。
+  3. **克制型动态排版（Purposeful Kinetic Typography）**：仅对首屏 Hero 主句关键词或数据跃迁使用一次性的滑入/字重切换/逐词显现动效，严禁在长段落正文使用持续跳动或循环闪烁文字。
+
 > 🔗 **关联前端体验与架构钥匙**：骨架屏预加载与乐观 UI 更新见 [分册 01 · 钥匙 05](./01-ui-ux-and-vibe-coding.md)；有限状态机（FSM）、单一职责与防御编程见 [分册 05](./05-software-architecture-and-engineering.md)。
 
 ---
