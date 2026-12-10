@@ -12,7 +12,7 @@
     }
   ],
   "metadata": {
-    "version": "3.3.1",
+    "version": "3.4.0",
     "author": "Yun-BaiBai (plain-to-meta)",
     "description": "破除大白话与假专家头衔双重迷思：支持在模糊交互场景内嵌「前沿追问 + 大白话复述对齐」门禁，并通过「定向·借力(70把跨学科元知识与设计美学钥匙)·深挖」编译生产级提示词（支持中/英/日等多语言自适应输出）",
     "templateType": "optimize",
