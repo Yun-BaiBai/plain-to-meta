@@ -21,11 +21,20 @@
 ## 💡 Why It Works: Three Core Pillars
 
 1. **Pillar 1 — Align Intent First (Grill & Mirror Before Domain Jargon)**
-   - When a brief is vague or open to misinterpretation, AI first inspects workspace/context facts itself, asks **1–3 plain-talk frontier decisions per round** (`Reply "Yes" to accept`), and mirrors the target, success criteria, and guardrails in plain language (`🪞 Intent Alignment Mirror`) before translating anything into specialized keys (auto-bypassed when the brief is already crystal clear or you ask it to act immediately).
+   - When a brief is vague or open to misinterpretation, AI first inspects workspace/context facts itself, separates your real goal from premature implementation guesses, asks **1–3 plain-talk frontier decisions per round** (`Reply "Yes" to accept`), and mirrors the target, success criteria, and guardrails in plain language (`🪞 Intent Alignment Mirror`) before translating anything into specialized keys (auto-bypassed when the brief is already crystal clear or you ask it to act immediately).
 2. **Pillar 2 — Break the "Plain Language" Myth (Activate 71 Meta-Knowledge & Design Keys)**
    - Plain language (*"make it look fancy, cool, tech-focused"*) fails to trigger the LLM's latent expert consensus, defaulting to generic purple gradients and cluttered UIs. Injecting named design/engineering keys (`Bento Grid`, `Neo-Brutalism`, `Terminal Aesthetic`, `Progressive Disclosure`, `Monte Carlo Simulation`, `Ablation Study`, `Pyramid Principle`, `Silhouette Rule`) unlocks battle-tested design tokens and architectures—each paired with a **1-sentence plain-language explanation**.
 3. **Pillar 3 — Break the "You Are an Expert" Myth (`Orient -> Borrow -> Ground & Falsify`)**
-   - Telling AI *"You are a world-class expert"* triggers **Tone Cosplay**—fancier buzzwords on the exact same lazy workflow. Instead, `plain-to-meta` bakes cross-disciplinary actions directly into the deliverable, uncovers omitted prerequisites (`Orient`), and switches on primary-source citations, Popperian falsification, and an audit log of unverified items (`Ground & Falsify`) on research/decision tasks.
+   - Telling AI *"You are a world-class expert"* triggers **Tone Cosplay**—fancier buzzwords on the exact same lazy workflow. Instead, `plain-to-meta` bakes cross-disciplinary actions directly into the deliverable, uncovers omitted prerequisites (`Orient`), enforces clear autonomy/disclosure boundaries and evidence-based pushback, and switches on primary-source citations, Popperian falsification, and an audit log of unverified items (`Ground & Falsify`) on research/decision tasks.
+
+---
+
+## ✨ What's New in v3.4.1: Built for Reasoning & Long-Horizon Agents
+
+1. **Unbind Need vs. Premature Solution**: During Phase 1 alignment, separates what you truly need from casual implementation guesses so untested workarounds never get locked in as hard requirements.
+2. **Subtract Rigid Paths, Add Crisp Goals & Boundaries (`Async Delegation`)**: When compiling prompts for frontier reasoning or long-horizon agents, strips micromanaged step lists while making goals, autonomous exploration + self-verification rights, goal-change approval gates, and proactive reporting crystal clear.
+3. **Three-Tier Constraints & Non-Disclosure Guard**: Explicitly separates **Hard Constraints**, **Replaceable References**, and **Internal-Only Background (Never Disclose Externally)**—preventing agents from treating examples as dogma or leaking internal context into external deliverables.
+4. **Evidence-Based Pushback (Anti-Capitulation)**: When challenged mid-task, re-evaluates strictly on facts and evidence—fixing real mistakes immediately, while standing firm with clear reasoning when the original conclusion holds instead of blindly apologizing.
 
 ---
 
@@ -87,6 +96,8 @@ These editorial mockups show how aligning intent first and applying specific dom
 | *"Vibe-coded tools dump 50 knobs and settings onto the home screen"* | 58 controls crammed above the fold causing immediate cognitive overload | **Progressive Disclosure + `Hick's Law`** | **Keeps 80% core workflows upfront (<18 elements) and moves low-frequency tuning into collapsible drawers** |
 | *"Writing 'You are a top expert' only changes the buzzwords, not the actual workflow"* | Flowery expert tone paired with shallow, unchanged checklists | **De-Roleplayed Execution (`Orient -> Borrow -> Ground & Falsify`)** | **Strips persona fluff; fixes omitted prerequisites upfront and bakes cross-disciplinary rules directly into output** |
 | *"AI agrees blindly with my assumptions or treats random blog posts as verified facts"* | Sycophantic validation or citing secondhand rumors as confirmed truth | **Popperian Falsification + Primary Sourcing + Unverified Log** | **Actively hunts disconfirming counter-evidence, traces primary official docs, and isolates unchecked items** |
+| *"I gave AI sample references and internal notes, and it either copied rigid steps blindly or leaked internal context into public copy"* | Treats reference examples as inflexible law or exposes internal-only background directly in external output | **Async Delegation & Three-Tier Constraint Guard (`Async Delegation & Constraint Tiering`)** | **Subtracts rigid paths while adding sharp goals & boundaries; splits Hard Constraints / Replaceable References / Internal-Only Non-Disclosure with self-check autonomy** |
+| *"AI was right the first time, I casually asked 'are you sure?', and it instantly apologized and broke a working answer"* | Sycophantic capitulation—abandons sound conclusions and rewrites blindly around an unverified hunch | **Evidence-Based Pushback + `Need vs. Solution Unbinding`** | **Separates real goals from casual assumptions; re-evaluates pushback on evidence—fixes real bugs immediately or defends sound conclusions with proof** |
 | *"Stuffing 38 best-practice rules into one prompt makes the AI incoherent"* | Conflicting instructions fighting each other, producing stiff output | **Ablation Study (`Ablation Study`)** | **Tests marginal contribution per rule, strips interfering clutter, and distills down to 8 orthogonal laws** |
 | *"Given historical stats for two teams, AI hedges with 'anything can happen'"* | Empty truisms with zero probabilistic rigor or actionable bounds | **Monte Carlo Simulation (`Monte Carlo Simulation`)** | **Models baseline distributions -> runs 10,000+ stochastic simulations -> outputs calibrated win-rate intervals** |
 | *"AI-generated decks look pretty but read like a diary with the point buried at the end"* | 9 slides of background before finally revealing the recommendation | **Pyramid Principle + `MECE` + `SCQA`** | **Puts the verdict upfront on Slide 1–2, writes action titles across every slide, and structures evidence MECE** |
@@ -102,7 +113,7 @@ These editorial mockups show how aligning intent first and applying specific dom
 
 1. **Two-Stage Align-First Gate (`Grill & Mirror -> Plain-to-Meta`)**:
    - **Global Language Matching**: Bilingual trigger metadata and universal user-language matching automatically localize frontier questions, intent playback, plain-language key anchors, and deliverables to English, Chinese, Japanese, Korean, Spanish, and more.
-   - **Phase 1 (Align First)**: Researches workspace facts itself, asks **1–3 plain-talk frontier decisions per round**, and mirrors the goal, success criteria, and guardrails in plain language before any jargon or heavy execution (auto-bypassed on unambiguous briefs or explicit skip commands).
+   - **Phase 1 (Align First)**: Researches workspace facts itself, separates real goals from premature implementation guesses, asks **1–3 plain-talk frontier decisions per round**, and mirrors the goal, success criteria, and guardrails in plain language before any jargon or heavy execution (auto-bypassed on unambiguous briefs or explicit skip commands).
    - **Phase 2 (Translate & Deliver)**: Injects **1–3 orthogonal keys** and routes directly into **⚡ Mode A (Direct Execution)**, **🚀 Mode B (Prompt Compiler)**, or **🔧 Mode C (Targeted Surgical Patching)**.
 2. **De-Roleplayed `Orient -> Borrow -> Ground & Falsify` & Scenario Routing**:
    - **Engineering / UI / Visual / Creative tasks**: Focus on prerequisite gap fixing, concrete structural constraints baked into the output, and anti-mediocrity visual/physical redlines.
@@ -155,7 +166,7 @@ Copy the system prompt from [`adapters/standalone-system-prompt.md`](./adapters/
 
 ### 5. Prompt Optimizer (`linshenkx/prompt-optimizer`) Custom Template
 
-Import [`adapters/prompt-optimizer-template.json`](./adapters/prompt-optimizer-template.json) into Prompt Optimizer to equip it with our v3.4 engine (71 verified Meta-Knowledge Keys, Vibe Coding design styles, Two-Stage Align-First gate, Orient-Borrow-Ground execution, and Decision-Tree Frontier Grilling).
+Import [`adapters/prompt-optimizer-template.json`](./adapters/prompt-optimizer-template.json) into Prompt Optimizer to equip it with our v3.4.1 engine (71 verified Meta-Knowledge Keys, Vibe Coding design styles, Two-Stage Align-First gate, Orient-Borrow-Ground execution, Async Delegation & Constraint Tiering, and Decision-Tree Frontier Grilling).
 
 ---
 
