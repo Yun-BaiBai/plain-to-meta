@@ -1,5 +1,9 @@
 # 🔑 plain-to-meta (Align-First Meta-Knowledge & Vibe Coding Engine)
 
+> **⚠️ Archived / No Longer Maintained**
+> Modern coding agents (Cursor, Claude Code, Antigravity, Codex, etc.) now handle clarifying questions natively, and lighter single-turn alternatives exist. This repository is archived for reference only.
+> Recommended replacements: **`/reframe`**, **`/sharpen`**, and **`/in-your-own-words`** from Lauren Tan (`@poteto`)'s [`pstack`](https://github.com/cursor/plugins/tree/main/pstack) (standalone cross-agent mirror: [`backnotprop/pstack`](https://github.com/backnotprop/pstack)).
+
 > **Empowering anyone to Vibe Code with world-class design and architecture.** First align intent through plain-talk frontier questions and playback so AI never builds the wrong thing; then translate the confirmed goal into **71 verified Meta-Knowledge & Design Style Keys** across 7 volumes—enforcing **Orient -> Borrow -> Ground & Falsify** so AI delivers concrete code, layouts, and systems instead of hollow "expert" tone cosplay.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)

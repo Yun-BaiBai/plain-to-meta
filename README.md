@@ -1,5 +1,9 @@
 # 🔑 plain-to-meta（先对频、再转码的元知识实做引擎）
 
+> **⚠️ 本项目已停止维护并归档（Archived）**
+> 随着主流 Agent（Cursor、Claude Code、Antigravity、Codex 等）原生内置追问对齐，且社区已有更轻量、单轮闭环的替代方案，本项目不再继续更新。
+> 推荐直接使用 Lauren Tan (`@poteto`) 开源的 [`pstack`](https://github.com/cursor/plugins/tree/main/pstack)（跨平台独立镜像：[`backnotprop/pstack`](https://github.com/backnotprop/pstack)）中的 **`/reframe`**、**`/sharpen`** 与 **`/in-your-own-words`**。
+
 > **让小白也能轻松优雅地 Vibe Coding：先用纯大白话追问并复述确认思维对齐，告别 AI 误解乱猜；再 1 秒逆向激活 71 把跨学科“元知识钥匙”与现代设计流派，告别“高端大气”空洞表达与“你是XX专家”假腔调，把专业方法直接做进代码、版面与方案里。**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
